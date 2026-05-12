@@ -1,0 +1,23 @@
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\bin\Debug\net8.0\GameScore.Domain.deps.json
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\bin\Debug\net8.0\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\bin\Debug\net8.0\GameScore.Domain.pdb
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.sourcelink.json
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\refint\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.pdb
+C:\Users\Rohit\Desktop\2nDAW\ENTORNS DE DESENVOLUPAMENT - UNIT TESTING\GameScore.Domain\obj\Debug\net8.0\ref\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\bin\Debug\net8.0\GameScore.Domain.deps.json
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\bin\Debug\net8.0\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\bin\Debug\net8.0\GameScore.Domain.pdb
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.AssemblyInfoInputs.cache
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.AssemblyInfo.cs
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\refint\GameScore.Domain.dll
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\GameScore.Domain.pdb
+C:\Users\Rohit\Desktop\2nDAW\Practica-Recuperaci-M5---UNIT-TESTING---Rohit\GameScore.Domain\obj\Debug\net8.0\ref\GameScore.Domain.dll
